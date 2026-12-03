@@ -1,0 +1,14 @@
+# دادهٔ محلی بک‌اند
+backend/data/*
+!backend/data/products.json
+!backend/data/settings.json
+
+# پایتون
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# سیستم‌عامل
+.DS_Store
+Thumbs.db

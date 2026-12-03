@@ -1,0 +1,32 @@
+# فایل‌های محیطی محلی
+.env
+.env.*
+!.env.example
+
+# دیتابیس محلی
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# پایتون
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# سیستم‌عامل و ادیتور
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# لاگ‌ها
+*.log

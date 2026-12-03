@@ -1,0 +1,162 @@
+/* فرم تکمیل سفارش — لایهٔ تمام‌صفحه با کارت شیشه‌ای */
+
+.checkout-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 220;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(4, 6, 11, 0.72);
+  backdrop-filter: blur(6px);
+}
+
+.checkout-layer.is-open {
+  display: flex;
+}
+
+.checkout {
+  width: min(560px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 26px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-lg);
+  background: var(--glass-2);
+  box-shadow: var(--shadow-2);
+}
+
+.checkout__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.checkout__head h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.checkout__form {
+  display: grid;
+  gap: 16px;
+}
+
+.checkout__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.checkout__field {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.checkout__field span {
+  padding-inline-start: 2px;
+}
+
+.checkout__field input {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--ink-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s var(--ease);
+}
+
+.checkout__field input:focus {
+  outline: none;
+  border-color: var(--mint);
+}
+
+.checkout__field input::placeholder {
+  color: var(--dim);
+}
+
+.checkout__summary {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: rgba(10, 13, 21, 0.6);
+}
+
+.checkout__summary .sum-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.checkout__summary .sum-row--total {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  color: var(--text);
+}
+
+.checkout__note {
+  min-height: 20px;
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.checkout__note.is-error {
+  color: #ff9aa6;
+}
+
+.checkout__done {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  text-align: center;
+}
+
+.checkout__done[hidden] {
+  display: none;
+}
+
+.checkout__tick {
+  width: 48px;
+  height: 48px;
+  color: var(--mint);
+}
+
+.checkout__done h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.checkout__code {
+  font-size: 24px;
+  letter-spacing: 2px;
+  color: var(--ice);
+}
+
+.checkout__done-note {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+@media (max-width: 560px) {
+  .checkout__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout {
+    padding: 20px;
+  }
+}

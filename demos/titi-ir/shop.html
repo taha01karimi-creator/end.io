@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#06080d" />
+    <meta
+      name="description"
+      content="ویترین چشمک — همه ۵۵ عینک آفتابی در ۱۱ سبک، با فیلتر دسته، جنسیت، قیمت و تخفیف."
+    />
+    <title>فروشگاه | چشمک</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css?v=3" />
+    <link rel="stylesheet" href="css/shop.css?v=3" />
+    <link rel="stylesheet" href="css/ui.css?v=3" />
+    <link rel="stylesheet" href="css/pages.css?v=3" />
+    <link rel="stylesheet" href="css/checkout.css?v=3" />
+  </head>
+  <body data-page="shop">
+    <div data-chrome="top"></div>
+
+    <main class="shop-page" id="top">
+      <div class="shell">
+        <nav class="crumbs" aria-label="مسیر صفحه">
+          <a href="index.html">خانه</a>
+          <span>/</span>
+          <b id="shopCrumb">فروشگاه</b>
+        </nav>
+
+        <header class="shop-hero">
+          <div>
+            <span class="eyebrow">
+              <span class="pulse-dot"></span>
+              ویترین چشمک
+            </span>
+            <h1 class="h2" id="shopTitle">همه ۵۵ عینک</h1>
+            <p class="lead">
+              ۱۱ سبک، ۵ مدل در هر سبک. با فیلترها دقیقاً همان قابی را پیدا کن که می‌خواهی.
+            </p>
+          </div>
+          <div class="shop-hero__stats">
+            <div>
+              <b>۵۵</b>
+              <span>مدل موجود</span>
+            </div>
+            <div>
+              <b>۱۱</b>
+              <span>سبک</span>
+            </div>
+            <div>
+              <b>۴٫۸</b>
+              <span>میانگین امتیاز</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="shop-layout">
+          <aside class="filters" id="filterPanel" aria-label="فیلترها">
+            <div class="filters__head">
+              <strong>
+                <svg><use href="#i-sliders" /></svg>
+                فیلترها
+              </strong>
+              <button class="icon-btn filters__close" id="closeFilters" aria-label="بستن فیلترها">
+                <svg><use href="#i-close" /></svg>
+              </button>
+            </div>
+
+            <div class="filters__body">
+              <div class="filter-group">
+                <h3>سبک عینک</h3>
+                <div class="filter-list" id="filterCats"></div>
+              </div>
+
+              <div class="filter-group">
+                <h3>رده سنی</h3>
+                <div class="chips" id="filterGenders">
+                  <button class="chip is-active" data-gender="all">همه</button>
+                  <button class="chip" data-gender="women">زنانه</button>
+                  <button class="chip" data-gender="men">مردانه</button>
+                  <button class="chip" data-gender="kids">بچگانه</button>
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <h3>حداکثر قیمت</h3>
+                <input
+                  type="range"
+                  id="priceRange"
+                  class="range"
+                  min="900000"
+                  max="6000000"
+                  step="100000"
+                  value="6000000"
+                  aria-label="حداکثر قیمت"
+                />
+                <div class="range__label"><span id="priceLabel">تا ۶٬۰۰۰٬۰۰۰ تومان</span></div>
+              </div>
+
+              <div class="filter-group">
+                <label class="switch">
+                  <input type="checkbox" id="onlyOffers" />
+                  <span class="switch__track"><span></span></span>
+                  <span>فقط محصولات تخفیف‌دار</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="filters__foot">
+              <button class="btn btn--ghost btn--sm" id="resetFilters">حذف فیلترها</button>
+              <button class="btn btn--primary btn--sm" id="applyFilters">نمایش نتیجه</button>
+            </div>
+          </aside>
+          <div class="filters-backdrop" id="filtersBackdrop"></div>
+
+          <div class="shop-main">
+            <div class="shop-toolbar">
+              <button class="btn btn--ghost btn--sm shop-toolbar__filter" id="openFilters">
+                <svg><use href="#i-sliders" /></svg>
+                فیلتر
+              </button>
+              <label class="field field--search shop-toolbar__search">
+                <svg><use href="#i-search" /></svg>
+                <input
+                  type="search"
+                  id="shopSearch"
+                  placeholder="جست‌وجو در ۵۵ عینک…"
+                  aria-label="جست‌وجو"
+                />
+              </label>
+              <label class="field shop-toolbar__sort">
+                <select id="sortSelect" aria-label="مرتب‌سازی">
+                  <option value="featured">پیشنهاد چشمک</option>
+                  <option value="cheap">ارزان‌ترین</option>
+                  <option value="expensive">گران‌ترین</option>
+                  <option value="rating">بیشترین امتیاز</option>
+                  <option value="off">بیشترین تخفیف</option>
+                  <option value="new">جدیدترین</option>
+                </select>
+              </label>
+              <span class="result-count" id="resultCount">
+                <b>۵۵</b>
+                محصول
+              </span>
+            </div>
+
+            <div class="shop-cats" id="shopCats"></div>
+            <div class="active-filters" id="activeFilters" hidden></div>
+
+            <div class="shop-grid" id="shopGrid"></div>
+
+            <div class="empty-state" id="shopEmpty" hidden>
+              <svg><use href="#i-search" /></svg>
+              <strong>با این فیلترها محصولی پیدا نشد</strong>
+              <p>یکی از فیلترها را بردار یا محدوده قیمت را بازتر کن.</p>
+              <button class="btn btn--ghost btn--sm" id="resetFilters2">حذف همه فیلترها</button>
+            </div>
+
+            <div class="shop-more">
+              <button class="btn btn--ghost" id="loadMore">
+                نمایش محصولات بیشتر
+                <svg><use href="#i-plus" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div data-chrome="bottom"></div>
+
+    <script src="js/data.js?v=3" defer></script>
+    <script src="js/icons.js?v=3" defer></script>
+    <script src="js/chrome.js?v=3" defer></script>
+    <script src="js/app.js?v=3" defer></script>
+    <script src="js/ui.js?v=3" defer></script>
+    <script src="js/api.js?v=3" defer></script>
+    <script src="js/checkout.js?v=3" defer></script>
+    <script src="js/main.js?v=3" defer></script>
+  </body>
+</html>

@@ -1,0 +1,1022 @@
+{
+  "shop": {
+    "freeShipping": 5000000
+  },
+  "categories": [
+    {
+      "slug": "classic",
+      "name": "کلاسیک",
+      "sub": "قاب‌های خنثی و همیشه مد روز",
+      "tint": [
+        "#1b2235",
+        "#38405c"
+      ]
+    },
+    {
+      "slug": "aviator",
+      "name": "هوانوردی",
+      "sub": "خلبانی، سبک و بی‌مرز",
+      "tint": [
+        "#12202b",
+        "#3f5f6b"
+      ]
+    },
+    {
+      "slug": "cateye",
+      "name": "کت‌آی",
+      "sub": "گوشه‌های پروازکرده و جسور",
+      "tint": [
+        "#241a2f",
+        "#5b3f6e"
+      ]
+    },
+    {
+      "slug": "round",
+      "name": "گرد",
+      "sub": "رترو، هنری و روشنفکرانه",
+      "tint": [
+        "#20261a",
+        "#4c5a36"
+      ]
+    },
+    {
+      "slug": "oversize",
+      "name": "اورسایز",
+      "sub": "پوشش کامل با حضور پررنگ",
+      "tint": [
+        "#1a1f2c",
+        "#39435c"
+      ]
+    },
+    {
+      "slug": "sport",
+      "name": "اسپرت",
+      "sub": "سبک، منعطف و مقاوم برای حرکت",
+      "tint": [
+        "#0e2530",
+        "#2f7f86"
+      ]
+    },
+    {
+      "slug": "square",
+      "name": "مربعی",
+      "sub": "خطوط تیز و مدرن شهری",
+      "tint": [
+        "#1c1c26",
+        "#3d3d52"
+      ]
+    },
+    {
+      "slug": "mirror",
+      "name": "آینه‌ای",
+      "sub": "بازتاب کنترل‌شده نور",
+      "tint": [
+        "#152a3a",
+        "#4a86a8"
+      ]
+    },
+    {
+      "slug": "clear",
+      "name": "شفاف",
+      "sub": "فریم‌های کریستالی و سبک",
+      "tint": [
+        "#233042",
+        "#6f8aa6"
+      ]
+    },
+    {
+      "slug": "retro",
+      "name": "رترو",
+      "sub": "الهام از دهه هفتاد",
+      "tint": [
+        "#251e2b",
+        "#6b4f5d"
+      ]
+    },
+    {
+      "slug": "minimal",
+      "name": "مینیمال",
+      "sub": "فلزی، نازک و بی‌ادعا",
+      "tint": [
+        "#1d2228",
+        "#55636e"
+      ]
+    }
+  ],
+  "brands": [
+    "VISIONA",
+    "NOCTA",
+    "LUNARE",
+    "AURA",
+    "SOLARIS",
+    "MIRAK"
+  ],
+  "products": [
+    {
+      "id": "p01",
+      "name": "کلاسیک اکلیلی مشکی",
+      "cat": "classic",
+      "gender": "women",
+      "brand": "LUNARE",
+      "price": 3480000,
+      "oldPrice": 3980000,
+      "rating": 4.8,
+      "reviews": 214,
+      "badge": "پرفروش",
+      "colors": [
+        "#141a26",
+        "#42557a"
+      ]
+    },
+    {
+      "id": "p02",
+      "name": "کلاسیک لاک‌پشتی جنگلی",
+      "cat": "classic",
+      "gender": "men",
+      "brand": "VISIONA",
+      "price": 3290000,
+      "oldPrice": 0,
+      "rating": 4.7,
+      "reviews": 168,
+      "badge": "",
+      "colors": [
+        "#3a2a1e",
+        "#3f5c3a"
+      ]
+    },
+    {
+      "id": "p03",
+      "name": "کلاسیک بچگانه سرمه‌ای",
+      "cat": "classic",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1190000,
+      "oldPrice": 1390000,
+      "rating": 4.8,
+      "reviews": 76,
+      "badge": "پرفروش",
+      "colors": [
+        "#17253f",
+        "#3d6ea8"
+      ]
+    },
+    {
+      "id": "p04",
+      "name": "کلاسیک شیری گرادیان",
+      "cat": "classic",
+      "gender": "women",
+      "brand": "AURA",
+      "price": 3750000,
+      "oldPrice": 0,
+      "rating": 4.6,
+      "reviews": 132,
+      "badge": "جدید",
+      "colors": [
+        "#e9e2d2",
+        "#5b6678"
+      ]
+    },
+    {
+      "id": "p05",
+      "name": "کلاسیک فلزی مات",
+      "cat": "classic",
+      "gender": "men",
+      "brand": "NOCTA",
+      "price": 3120000,
+      "oldPrice": 3640000,
+      "rating": 4.7,
+      "reviews": 191,
+      "badge": "",
+      "colors": [
+        "#22262d",
+        "#5a6570"
+      ]
+    },
+    {
+      "id": "p06",
+      "name": "هوانوردی طلایی کلاسیک",
+      "cat": "aviator",
+      "gender": "men",
+      "brand": "VISIONA",
+      "price": 4290000,
+      "oldPrice": 4980000,
+      "rating": 4.9,
+      "reviews": 341,
+      "badge": "پرفروش",
+      "colors": [
+        "#c9b583",
+        "#4f6a63"
+      ]
+    },
+    {
+      "id": "p07",
+      "name": "هوانوردی نقره‌ای آبی",
+      "cat": "aviator",
+      "gender": "women",
+      "brand": "LUNARE",
+      "price": 3980000,
+      "oldPrice": 0,
+      "rating": 4.8,
+      "reviews": 207,
+      "badge": "",
+      "colors": [
+        "#c9d3df",
+        "#4a86b8"
+      ]
+    },
+    {
+      "id": "p08",
+      "name": "هوانوردی بچگانه آبی",
+      "cat": "aviator",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1290000,
+      "oldPrice": 1490000,
+      "rating": 4.8,
+      "reviews": 63,
+      "badge": "جدید",
+      "colors": [
+        "#1b5fa8",
+        "#2b4a6b"
+      ]
+    },
+    {
+      "id": "p09",
+      "name": "هوانوردی گان‌متال",
+      "cat": "aviator",
+      "gender": "men",
+      "brand": "SOLARIS",
+      "price": 3690000,
+      "oldPrice": 0,
+      "rating": 4.7,
+      "reviews": 148,
+      "badge": "",
+      "colors": [
+        "#3a424c",
+        "#20262e"
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "هوانوردی پلاتینیوم آینه‌ای",
+      "cat": "aviator",
+      "gender": "women",
+      "brand": "AURA",
+      "price": 4580000,
+      "oldPrice": 5280000,
+      "rating": 4.9,
+      "reviews": 264,
+      "badge": "ویژه",
+      "colors": [
+        "#d7e0ea",
+        "#6fb2d9"
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "کت‌آی مشکی بنفش",
+      "cat": "cateye",
+      "gender": "women",
+      "brand": "LUNARE",
+      "price": 3550000,
+      "oldPrice": 0,
+      "rating": 4.8,
+      "reviews": 158,
+      "badge": "",
+      "colors": [
+        "#1a1520",
+        "#5d3f7a"
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "کت‌آی بورگاندی",
+      "cat": "cateye",
+      "gender": "women",
+      "brand": "NOCTA",
+      "price": 3390000,
+      "oldPrice": 3890000,
+      "rating": 4.7,
+      "reviews": 121,
+      "badge": "",
+      "colors": [
+        "#3d1626",
+        "#5c4a58"
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "کت‌آی کریستال",
+      "cat": "cateye",
+      "gender": "men",
+      "brand": "AURA",
+      "price": 3690000,
+      "oldPrice": 0,
+      "rating": 4.6,
+      "reviews": 89,
+      "badge": "جدید",
+      "colors": [
+        "#cbd6de",
+        "#7f97a8"
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "کت‌آی بچگانه نعنایی",
+      "cat": "cateye",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1150000,
+      "oldPrice": 1340000,
+      "rating": 4.7,
+      "reviews": 48,
+      "badge": "",
+      "colors": [
+        "#17352f",
+        "#4f9c86"
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "کت‌آی آینه‌ای آبی",
+      "cat": "cateye",
+      "gender": "men",
+      "brand": "SOLARIS",
+      "price": 4280000,
+      "oldPrice": 4860000,
+      "rating": 4.9,
+      "reviews": 233,
+      "badge": "ویژه",
+      "colors": [
+        "#151a22",
+        "#4a9bd1"
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "گرد طلایی زیتونی",
+      "cat": "round",
+      "gender": "men",
+      "brand": "VISIONA",
+      "price": 3150000,
+      "oldPrice": 0,
+      "rating": 4.7,
+      "reviews": 142,
+      "badge": "",
+      "colors": [
+        "#c8b27a",
+        "#4b5e37"
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "گرد نقره‌ای یخی",
+      "cat": "round",
+      "gender": "women",
+      "brand": "AURA",
+      "price": 2980000,
+      "oldPrice": 3450000,
+      "rating": 4.6,
+      "reviews": 118,
+      "badge": "",
+      "colors": [
+        "#cfd9e4",
+        "#8ec3e0"
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "گرد بچگانه نعنایی",
+      "cat": "round",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 990000,
+      "oldPrice": 0,
+      "rating": 4.8,
+      "reviews": 57,
+      "badge": "پرفروش",
+      "colors": [
+        "#1c4a3f",
+        "#58a48d"
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "گرد فلزی مات",
+      "cat": "round",
+      "gender": "men",
+      "brand": "NOCTA",
+      "price": 2790000,
+      "oldPrice": 3190000,
+      "rating": 4.5,
+      "reviews": 104,
+      "badge": "",
+      "colors": [
+        "#24282e",
+        "#555f6b"
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "گرد سرمه‌ای دودی",
+      "cat": "round",
+      "gender": "women",
+      "brand": "LUNARE",
+      "price": 3050000,
+      "oldPrice": 0,
+      "rating": 4.7,
+      "reviews": 167,
+      "badge": "جدید",
+      "colors": [
+        "#1b2840",
+        "#4b5666"
+      ]
+    },
+    {
+      "id": "p21",
+      "name": "اورسایز مشکی بلک‌آیدی",
+      "cat": "oversize",
+      "gender": "women",
+      "brand": "LUNARE",
+      "price": 4180000,
+      "oldPrice": 4790000,
+      "rating": 4.9,
+      "reviews": 287,
+      "badge": "پرفروش",
+      "colors": [
+        "#10141c",
+        "#343d50"
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "اورسایز گان‌متال",
+      "cat": "oversize",
+      "gender": "men",
+      "brand": "SOLARIS",
+      "price": 3890000,
+      "oldPrice": 0,
+      "rating": 4.7,
+      "reviews": 176,
+      "badge": "",
+      "colors": [
+        "#333a44",
+        "#4a5560"
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "اورسایز بچگانه آبی",
+      "cat": "oversize",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1250000,
+      "oldPrice": 1450000,
+      "rating": 4.8,
+      "reviews": 52,
+      "badge": "",
+      "colors": [
+        "#2e6ea8",
+        "#4f8fc4"
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "اورسایز شفاف مهتابی",
+      "cat": "oversize",
+      "gender": "women",
+      "brand": "AURA",
+      "price": 3640000,
+      "oldPrice": 0,
+      "rating": 4.5,
+      "reviews": 96,
+      "badge": "جدید",
+      "colors": [
+        "#b9c6d2",
+        "#647487"
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "اورسایز زغالی",
+      "cat": "oversize",
+      "gender": "men",
+      "brand": "NOCTA",
+      "price": 3980000,
+      "oldPrice": 4560000,
+      "rating": 4.8,
+      "reviews": 213,
+      "badge": "",
+      "colors": [
+        "#2a2e36",
+        "#59616c"
+      ]
+    },
+    {
+      "id": "p26",
+      "name": "اسپرت پلاریزه کوهستان",
+      "cat": "sport",
+      "gender": "men",
+      "brand": "SOLARIS",
+      "price": 2980000,
+      "oldPrice": 3680000,
+      "rating": 4.8,
+      "reviews": 193,
+      "badge": "",
+      "colors": [
+        "#122f36",
+        "#2f8b93"
+      ]
+    },
+    {
+      "id": "p27",
+      "name": "اسپرت دوچرخه‌سواری",
+      "cat": "sport",
+      "gender": "men",
+      "brand": "SOLARIS",
+      "price": 2450000,
+      "oldPrice": 2990000,
+      "rating": 4.7,
+      "reviews": 164,
+      "badge": "پرفروش",
+      "colors": [
+        "#0f2a26",
+        "#2f8f78"
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "اسپرت سبک شهری",
+      "cat": "sport",
+      "gender": "women",
+      "brand": "AURA",
+      "price": 2680000,
+      "oldPrice": 0,
+      "rating": 4.6,
+      "reviews": 122,
+      "badge": "",
+      "colors": [
+        "#21313d",
+        "#5c8fa8"
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "اسپرت آینه‌ای دوندگی",
+      "cat": "sport",
+      "gender": "women",
+      "brand": "NOCTA",
+      "price": 3190000,
+      "oldPrice": 3740000,
+      "rating": 4.8,
+      "reviews": 201,
+      "badge": "ویژه",
+      "colors": [
+        "#1a2c3c",
+        "#6ba7c9"
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "اسپرت بچگانه آبی",
+      "cat": "sport",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1090000,
+      "oldPrice": 1290000,
+      "rating": 4.7,
+      "reviews": 45,
+      "badge": "جدید",
+      "colors": [
+        "#1b4a7a",
+        "#3f86c4"
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "مربعی ژئومتریک مات",
+      "cat": "square",
+      "gender": "women",
+      "brand": "NOCTA",
+      "price": 3350000,
+      "oldPrice": 0,
+      "rating": 4.5,
+      "reviews": 96,
+      "badge": "",
+      "colors": [
+        "#181c24",
+        "#3f4658"
+      ]
+    },
+    {
+      "id": "p32",
+      "name": "مربعی طلایی لوکس",
+      "cat": "square",
+      "gender": "men",
+      "brand": "AURA",
+      "price": 4780000,
+      "oldPrice": 5620000,
+      "rating": 4.9,
+      "reviews": 318,
+      "badge": "پرفروش",
+      "colors": [
+        "#c7b07a",
+        "#232326"
+      ]
+    },
+    {
+      "id": "p33",
+      "name": "مربعی کریستالی",
+      "cat": "square",
+      "gender": "women",
+      "brand": "LUNARE",
+      "price": 3590000,
+      "oldPrice": 4120000,
+      "rating": 4.6,
+      "reviews": 134,
+      "badge": "",
+      "colors": [
+        "#cfdae4",
+        "#7c93a6"
+      ]
+    },
+    {
+      "id": "p34",
+      "name": "مربعی فلزی تیره",
+      "cat": "square",
+      "gender": "men",
+      "brand": "VISIONA",
+      "price": 3690000,
+      "oldPrice": 0,
+      "rating": 4.7,
+      "reviews": 156,
+      "badge": "جدید",
+      "colors": [
+        "#2b3038",
+        "#565f6b"
+      ]
+    },
+    {
+      "id": "p35",
+      "name": "مربعی بچگانه اسکیت",
+      "cat": "square",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1150000,
+      "oldPrice": 1390000,
+      "rating": 4.6,
+      "reviews": 37,
+      "badge": "",
+      "colors": [
+        "#16323d",
+        "#3f7e91"
+      ]
+    },
+    {
+      "id": "p36",
+      "name": "آینه‌ای نقره‌ای پلاریزه",
+      "cat": "mirror",
+      "gender": "men",
+      "brand": "SOLARIS",
+      "price": 4620000,
+      "oldPrice": 5480000,
+      "rating": 4.9,
+      "reviews": 402,
+      "badge": "پرفروش",
+      "colors": [
+        "#d9e3ed",
+        "#7fb3d6"
+      ]
+    },
+    {
+      "id": "p37",
+      "name": "آینه‌ای گرادیان آبی",
+      "cat": "mirror",
+      "gender": "women",
+      "brand": "SOLARIS",
+      "price": 3720000,
+      "oldPrice": 4360000,
+      "rating": 4.8,
+      "reviews": 221,
+      "badge": "",
+      "colors": [
+        "#162a3c",
+        "#4f9bd0"
+      ]
+    },
+    {
+      "id": "p38",
+      "name": "آینه‌ای دودی تیتانیوم",
+      "cat": "mirror",
+      "gender": "men",
+      "brand": "VISIONA",
+      "price": 4980000,
+      "oldPrice": 0,
+      "rating": 4.8,
+      "reviews": 187,
+      "badge": "ویژه",
+      "colors": [
+        "#333a44",
+        "#58606b"
+      ]
+    },
+    {
+      "id": "p39",
+      "name": "آینه‌ای بنفش شهری",
+      "cat": "mirror",
+      "gender": "women",
+      "brand": "AURA",
+      "price": 3890000,
+      "oldPrice": 0,
+      "rating": 4.7,
+      "reviews": 143,
+      "badge": "",
+      "colors": [
+        "#241f3a",
+        "#7f74c8"
+      ]
+    },
+    {
+      "id": "p40",
+      "name": "آینه‌ای بچگانه رنگین‌کمان",
+      "cat": "mirror",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1350000,
+      "oldPrice": 0,
+      "rating": 4.8,
+      "reviews": 58,
+      "badge": "جدید",
+      "colors": [
+        "#1b2b42",
+        "#6f9fd1"
+      ]
+    },
+    {
+      "id": "p41",
+      "name": "شفاف کریستال نور",
+      "cat": "clear",
+      "gender": "women",
+      "brand": "AURA",
+      "price": 2890000,
+      "oldPrice": 3420000,
+      "rating": 4.6,
+      "reviews": 141,
+      "badge": "",
+      "colors": [
+        "#c9d6df",
+        "#8ca8ba"
+      ]
+    },
+    {
+      "id": "p42",
+      "name": "شفاف کوارتز صورتی",
+      "cat": "clear",
+      "gender": "women",
+      "brand": "LUNARE",
+      "price": 3120000,
+      "oldPrice": 0,
+      "rating": 4.6,
+      "reviews": 112,
+      "badge": "جدید",
+      "colors": [
+        "#d9c4d6",
+        "#8e6f8b"
+      ]
+    },
+    {
+      "id": "p43",
+      "name": "شفاف خاکستری",
+      "cat": "clear",
+      "gender": "men",
+      "brand": "NOCTA",
+      "price": 2980000,
+      "oldPrice": 0,
+      "rating": 4.5,
+      "reviews": 87,
+      "badge": "",
+      "colors": [
+        "#aab6c1",
+        "#525c68"
+      ]
+    },
+    {
+      "id": "p44",
+      "name": "شفاف یخی آبی",
+      "cat": "clear",
+      "gender": "men",
+      "brand": "VISIONA",
+      "price": 3260000,
+      "oldPrice": 3740000,
+      "rating": 4.7,
+      "reviews": 129,
+      "badge": "",
+      "colors": [
+        "#bcd7e6",
+        "#5b88a3"
+      ]
+    },
+    {
+      "id": "p45",
+      "name": "شفاف بچگانه سبز",
+      "cat": "clear",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1080000,
+      "oldPrice": 0,
+      "rating": 4.7,
+      "reviews": 41,
+      "badge": "",
+      "colors": [
+        "#b9d8c9",
+        "#4c8a72"
+      ]
+    },
+    {
+      "id": "p46",
+      "name": "رترو هفتاد مخملی",
+      "cat": "retro",
+      "gender": "women",
+      "brand": "NOCTA",
+      "price": 3090000,
+      "oldPrice": 3740000,
+      "rating": 4.7,
+      "reviews": 176,
+      "badge": "",
+      "colors": [
+        "#2b1f2a",
+        "#7a5666"
+      ]
+    },
+    {
+      "id": "p47",
+      "name": "رترو نیم‌فریم زیتونی",
+      "cat": "retro",
+      "gender": "men",
+      "brand": "NOCTA",
+      "price": 2760000,
+      "oldPrice": 3280000,
+      "rating": 4.5,
+      "reviews": 97,
+      "badge": "",
+      "colors": [
+        "#252a1c",
+        "#65704a"
+      ]
+    },
+    {
+      "id": "p48",
+      "name": "رترو گرد دودی",
+      "cat": "retro",
+      "gender": "women",
+      "brand": "LUNARE",
+      "price": 3150000,
+      "oldPrice": 0,
+      "rating": 4.6,
+      "reviews": 118,
+      "badge": "جدید",
+      "colors": [
+        "#1f2429",
+        "#59616b"
+      ]
+    },
+    {
+      "id": "p49",
+      "name": "رترو مربعی زغالی",
+      "cat": "retro",
+      "gender": "men",
+      "brand": "VISIONA",
+      "price": 3390000,
+      "oldPrice": 0,
+      "rating": 4.8,
+      "reviews": 205,
+      "badge": "پرفروش",
+      "colors": [
+        "#292c33",
+        "#5b5f68"
+      ]
+    },
+    {
+      "id": "p50",
+      "name": "رترو بچگانه گرد",
+      "cat": "retro",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1120000,
+      "oldPrice": 1360000,
+      "rating": 4.6,
+      "reviews": 44,
+      "badge": "",
+      "colors": [
+        "#2c2530",
+        "#6c5a6e"
+      ]
+    },
+    {
+      "id": "p51",
+      "name": "مینیمال نازک استیل",
+      "cat": "minimal",
+      "gender": "men",
+      "brand": "VISIONA",
+      "price": 3450000,
+      "oldPrice": 0,
+      "rating": 4.8,
+      "reviews": 205,
+      "badge": "جدید",
+      "colors": [
+        "#c8d2dd",
+        "#5a6773"
+      ]
+    },
+    {
+      "id": "p52",
+      "name": "مینیمال گرد نقره‌ای",
+      "cat": "minimal",
+      "gender": "women",
+      "brand": "VISIONA",
+      "price": 3620000,
+      "oldPrice": 4280000,
+      "rating": 4.8,
+      "reviews": 187,
+      "badge": "",
+      "colors": [
+        "#d3dde8",
+        "#7f8f9c"
+      ]
+    },
+    {
+      "id": "p53",
+      "name": "مینیمال تیتانیوم مات",
+      "cat": "minimal",
+      "gender": "men",
+      "brand": "SOLARIS",
+      "price": 3980000,
+      "oldPrice": 4470000,
+      "rating": 4.7,
+      "reviews": 162,
+      "badge": "",
+      "colors": [
+        "#3a4149",
+        "#6c7682"
+      ]
+    },
+    {
+      "id": "p54",
+      "name": "مینیمال شامپاینی",
+      "cat": "minimal",
+      "gender": "women",
+      "brand": "AURA",
+      "price": 3860000,
+      "oldPrice": 0,
+      "rating": 4.7,
+      "reviews": 149,
+      "badge": "ویژه",
+      "colors": [
+        "#d8c9a8",
+        "#6b6154"
+      ]
+    },
+    {
+      "id": "p55",
+      "name": "مینیمال بچگانه فلزی",
+      "cat": "minimal",
+      "gender": "kids",
+      "brand": "MIRAK",
+      "price": 1390000,
+      "oldPrice": 1590000,
+      "rating": 4.5,
+      "reviews": 39,
+      "badge": "",
+      "colors": [
+        "#b9c6cf",
+        "#5e6f7d"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "نیلوفر احمدی",
+      "role": "خریدار کت‌آی",
+      "text": "کیفیت فریم واقعاً بالاتر از قیمتش بود. بسته‌بندی مرتب و ارسال سریع؛ رنگ لنز دقیقاً همان چیزی بود که در عکس دیدم.",
+      "rating": 5
+    },
+    {
+      "name": "امیرحسین رضایی",
+      "role": "خریدار هوانوردی",
+      "text": "سبک بودنش عالیه؛ چند ساعت پشت فرمون بودم و اصلاً اذیت نشدم. لنز پلاریزه بازتاب نور را کامل گرفته.",
+      "rating": 5
+    },
+    {
+      "name": "سارا محمدی",
+      "role": "خریدار بچگانه",
+      "text": "برای دخترم گرفتم و خیلی راضی بود. فریم منعطف است و خطری برای گوشش ندارد؛ پشتیبانی هم صبورانه راهنمایی کرد.",
+      "rating": 4
+    },
+    {
+      "name": "کیان مرادی",
+      "role": "خریدار مینیمال",
+      "text": "طراحی مینیمالش دقیقاً استایل من است. جعبه، دستمال و کیف چرمی همراه محصول واقعاً حس لوکس می‌دهد.",
+      "rating": 5
+    }
+  ]
+}

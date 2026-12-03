@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>کدلاین | فروشگاه اینترنتی مد و لباس</title>
+    <meta name="description" content="فروشگاه نمونه‌کار کدلاین؛ پوشاک زنانه، مردانه و بچگانه با جستجو، سبد خرید و صفحهٔ محصول." />
+    <meta name="theme-color" content="#f7f4ee" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="canonical" href="https://taha01karimi-creator.github.io/poshak.1/frontend/index.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="کدلاین" />
+    <meta property="og:title" content="کدلاین | فروشگاه اینترنتی مد و لباس" />
+    <meta property="og:description" content="نمونه‌کار فروشگاه پوشاک کدلاین با سه بخش زنانه، مردانه و بچگانه." />
+    <meta property="og:url" content="https://taha01karimi-creator.github.io/poshak.1/frontend/index.html" />
+    <meta property="og:image" content="https://taha01karimi-creator.github.io/poshak.1/frontend/images/hero/fall.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" as="image" href="images/hero/leather.jpg" fetchpriority="high" />
+    <link rel="stylesheet" href="css/style.css?v=17" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="app">
+      <div class="boot" aria-hidden="true">
+        <div class="boot__hero"></div>
+        <div class="boot__row"><i></i><i></i><i></i><i></i></div>
+        <p class="boot__note">در حال بارگذاری…</p>
+      </div>
+    </main>
+    <div id="site-overlays"></div>
+
+    <script src="js/utils.js?v=12"></script>
+    <script src="js/data.js?v=14"></script>
+    <script src="js/store.js?v=9"></script>
+    <script src="js/components.js?v=18"></script>
+    <script src="js/home.js?v=14"></script>
+    <script>
+      // اگر اسکریپت‌ها به هر دلیلی بالا نیامدند، صفحه سفید نماند
+      window.setTimeout(function () {
+        var app = document.getElementById("app");
+        if (app && app.querySelector(".boot")) {
+          app.innerHTML =
+            '<p style="padding:24px 4%;text-align:center;font:600 14px/1.9 Tahoma,sans-serif;color:#7a7062">' +
+            "صفحه دیر بالا آمد. یک‌بار با Ctrl+Shift+R تازه کن." +
+            "</p>";
+        }
+      }, 9000);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+# دیتابیس و لاگ‌های سرور
+backend/data/shop.db
+backend/server.log
+database/
+
+# پایتون
+__pycache__/
+*.pyc
+.venv/
+
+# سیستم‌عامل
+.DS_Store
+Thumbs.db
