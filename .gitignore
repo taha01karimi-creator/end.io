@@ -1,0 +1,21 @@
+# تنظیمات محلی
+.env
+
+# دیتابیس و لاگ‌ها
+*.db
+*.db-wal
+*.db-shm
+bot.log
+*.log
+run.out
+
+# پایتون
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# سیستم‌عامل
+.DS_Store
+Thumbs.db

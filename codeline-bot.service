@@ -1,0 +1,19 @@
+[Unit]
+Description=Codelaine Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# نام کاربری و مسیر پروژه را متناسب با سرور خود تغییر دهید
+User=botuser
+WorkingDirectory=/opt/codeline-bot
+EnvironmentFile=/opt/codeline-bot/.env
+ExecStart=/opt/codeline-bot/.venv/bin/python /opt/codeline-bot/main.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

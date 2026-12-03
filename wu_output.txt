@@ -1,0 +1,3 @@
+=== Triggering Windows Update ===
+Searching for updates...
+Found 0 driver updates

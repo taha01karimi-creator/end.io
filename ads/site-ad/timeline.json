@@ -1,0 +1,65 @@
+{
+  "total": 59.244,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "dur": 6.708,
+      "voice": "s1.mp3",
+      "voiceDur": 5.574
+    },
+    {
+      "id": "s2",
+      "start": 6.708,
+      "dur": 6.564,
+      "voice": "s2.mp3",
+      "voiceDur": 4.653
+    },
+    {
+      "id": "s3",
+      "start": 13.272,
+      "dur": 9.18,
+      "voice": "s3.mp3",
+      "voiceDur": 7.758
+    },
+    {
+      "id": "s4",
+      "start": 22.452,
+      "dur": 6.708,
+      "voice": "s4.mp3",
+      "voiceDur": 4.762
+    },
+    {
+      "id": "s5",
+      "start": 29.16,
+      "dur": 9.0,
+      "voice": "s5.mp3",
+      "voiceDur": 6.617
+    },
+    {
+      "id": "s6",
+      "start": 38.16,
+      "dur": 6.972,
+      "voice": "s6.mp3",
+      "voiceDur": 4.699
+    },
+    {
+      "id": "s7",
+      "start": 45.132,
+      "dur": 8.368,
+      "voice": "s7.mp3",
+      "voiceDur": 5.287
+    },
+    {
+      "id": "s8",
+      "start": 53.5,
+      "dur": 5.744,
+      "voice": "s8.mp3",
+      "voiceDur": 3.231
+    }
+  ],
+  "offset": {
+    "book": 1
+  }
+}

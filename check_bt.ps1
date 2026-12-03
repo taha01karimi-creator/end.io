@@ -1,0 +1,1 @@
+Get-PnpDevice | Where-Object { $_.FriendlyName -like '*Bluetooth*' } | Select-Object FriendlyName, Status, InstanceId
