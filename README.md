@@ -17,7 +17,16 @@ bot2/
 ├── .gitignore
 ├── Dockerfile
 ├── docker-compose.yml
-├── codeline-bot.service         # فایل سرویس systemd
+├── docs/
+│   ├── codeline-bot.service     # فایل سرویس systemd
+│   ├── DEPLOY-FREE.md           # راهنمای میزبانی رایگان
+│   └── FADEHOST-START.txt       # راهنمای استقرار روی FadeHost
+├── scripts/                     # اسکریپت‌های کمکی PowerShell و خروجی‌ها
+├── backups/                     # بسته‌های zip آپدیت و بکاپ
+├── screenshots/                 # اسکرین‌شات‌های نمونه‌کارها
+├── kodline-shop/                # سایت فروشگاه کدلاین (end.io)
+├── demos/                       # دموهای نمونه‌کار (titi، poshak، titi-ir، titi-shop)
+├── ads/                         # پروژه‌های تبلیغاتی
 ├── database/
 │   ├── __init__.py
 │   └── db.py                    # تمام کوئری‌های SQLite
@@ -152,10 +161,10 @@ python3 -m venv .venv
 sudo nano /opt/codeline-bot/.env     # توکن را بگذار
 ```
 
-فایل `codeline-bot.service` را باز کن و مسیر/کاربر را در صورت نیاز تغییر بده، سپس:
+فایل `docs/codeline-bot.service` را باز کن و مسیر/کاربر را در صورت نیاز تغییر بده، سپس:
 
 ```bash
-sudo cp codeline-bot.service /etc/systemd/system/
+sudo cp docs/codeline-bot.service /etc/systemd/system/
 sudo systemctl daemon-reload
 sudo systemctl enable --now codeline-bot
 sudo systemctl status codeline-bot
@@ -173,7 +182,7 @@ docker compose logs -f
 
 ### ج) هاست‌های رایگان/ارزان
 
-> راهنمای گام‌به‌گام میزبانی رایگان و ماندگار در فایل **`DEPLOY-FREE.md`** است.
+> راهنمای گام‌به‌گام میزبانی رایگان و ماندگار در فایل **`docs/DEPLOY-FREE.md`** است.
 > ربات فعلاً روی سرور **FadeHost** اجرا می‌شود؛ بکاپ دیتابیس هم داخل همین ربات و از روی همان سرور گرفته می‌شود.
 
 - **FadeHost / Railway / Fly.io**: پروژه را از پنل هاست آپلود کن، متغیرهای `.env` را وارد کن و دستور اجرا را `python main.py` بگذار. (روش Docker هم پشتیبانی می‌شود.)
