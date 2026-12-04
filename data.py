@@ -143,6 +143,7 @@ PORTFOLIO: list[dict] = [
         ),
         "tags": ["HTML5", "CSS3", "JavaScript", "UI/UX", "طراحی واکنش‌گرا", "فروشگاه اینترنتی"],
         "links": {
+            "demo": "https://kodline-shop-xfo4fg-preview.freebuff.site/",
             "github": "https://github.com/taha01karimi-creator/end.io",
         },
         "photo": "",
