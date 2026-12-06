@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>جستجو | فروشگاه اینترنتی کدلاین</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="search">
+
+<div id="site-header"></div>
+
+<main class="container page-main">
+  <nav class="breadcrumb" aria-label="مسیر صفحه">
+    <a href="index.html">خانه</a>
+    <span class="sep">‹</span>
+    <span class="current">جستجو</span>
+  </nav>
+
+  <section class="search-page">
+    <h1 class="page-title">جستجو در فروشگاه</h1>
+    <form class="search-page-form" action="search.html" method="get" role="search">
+      <input type="search" name="q" id="page-search-input" placeholder="نام محصول، مثلاً صندل مردانه ..." aria-label="عبارت جستجو" autocomplete="off">
+      <button type="submit" class="btn-primary btn-small">جستجو</button>
+    </form>
+    <div class="search-hints">
+      <span>پیشنهاد:</span>
+      <a class="chip" href="search.html?q=%D8%B5%D9%86%D8%AF%D9%84">صندل</a>
+      <a class="chip" href="search.html?q=%DA%A9%D9%81%D8%B4">کفش</a>
+      <a class="chip" href="search.html?q=%D8%A7%D8%B3%D9%84%DB%8C%D9%BE%D8%B1">اسلیپر</a>
+      <a class="chip" href="search.html?q=%D8%A8%D9%88%D8%AA">بوت</a>
+      <a class="chip" href="search.html?q=%DA%A9%D8%AA%D9%88%D9%86%DB%8C">کتونی</a>
+    </div>
+  </section>
+
+  <p class="list-count" id="search-summary"></p>
+  <div class="product-grid" id="search-grid"></div>
+</main>
+
+<div id="site-footer"></div>
+<nav id="site-bottomnav"></nav>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/search.js"></script>
+</body>
+</html>

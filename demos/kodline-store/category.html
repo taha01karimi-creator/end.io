@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دسته‌بندی | فروشگاه اینترنتی کدلاین</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="category">
+
+<div id="site-header"></div>
+
+<main class="container page-main">
+  <nav class="breadcrumb" aria-label="مسیر صفحه">
+    <a href="index.html">خانه</a>
+    <span class="sep">‹</span>
+    <a href="categories.html">دسته‌بندی‌ها</a>
+    <span class="sep">‹</span>
+    <span class="current" id="cat-crumb">دسته‌بندی</span>
+  </nav>
+
+  <h1 class="page-title" id="cat-title">دسته‌بندی</h1>
+  <p class="page-lead" id="cat-lead"></p>
+
+  <div class="search-hints" id="cat-chips"></div>
+
+  <div class="toolbar">
+    <label class="sort-label" for="cat-sort">نمایش بر اساس :</label>
+    <div class="sort-wrap">
+      <select id="cat-sort">
+        <option value="newer">جدیدترین ها</option>
+        <option value="cheap">ارزان ترین</option>
+        <option value="expensive">گران ترین</option>
+      </select>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </div>
+
+  <p class="list-count" id="cat-count"></p>
+  <div class="product-grid" id="cat-grid"></div>
+
+  <div class="content-actions">
+    <a class="btn-primary btn-small" href="index.html">همه محصولات</a>
+    <a class="btn-primary btn-small" href="page.html?slug=free-send">ارسال رایگان</a>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<nav id="site-bottomnav"></nav>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/category.js"></script>
+</body>
+</html>

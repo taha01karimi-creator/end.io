@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>کفش و صندل | فروشگاه اینترنتی کدلاین</title>
+<meta name="description" content="خرید انواع کفش، صندل، اسلیپر و دمپایی زنانه، مردانه و بچگانه از فروشگاه اینترنتی کدلاین">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="index">
+
+<div id="site-header"></div>
+
+<main>
+  <div class="container">
+
+    <nav class="breadcrumb" aria-label="مسیر صفحه">
+      <a href="index.html">فروشگاه اینترنتی کدلاین</a>
+      <span class="sep">‹</span>
+      <span class="current" id="breadcrumb-current">کفش و صندل</span>
+    </nav>
+
+    <section class="banners" aria-label="بنرها">
+      <a href="category.html?c=%D8%B5%D9%86%D8%AF%D9%84" class="banner"><img src="assets/img/1782882698.jpg" alt="صندل دابل بند، شیک و راحت" loading="lazy"></a>
+      <a href="category.html?c=%DA%A9%D9%81%D8%B4" class="banner"><img src="assets/img/1782882712.jpg" alt="کفش اسپرت نیوبالانس" loading="lazy"></a>
+    </section>
+
+    <section class="cat-row" id="categories" aria-label="زیردسته‌ها"></section>
+
+    <div class="toolbar">
+      <label class="sort-label" for="sort">نمایش بر اساس :</label>
+      <div class="sort-wrap">
+        <select id="sort">
+          <option value="newer">جدیدترین ها</option>
+          <option value="active">کالا های موجود</option>
+          <option value="topoff">پرتخفیف ترین ها</option>
+        </select>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+    </div>
+
+    <div class="filter-chip" id="filter-chip" hidden>
+      <span class="filter-chip-label">فیلتر فعال: <strong id="filter-chip-text"></strong></span>
+      <a class="filter-chip-clear" href="index.html" aria-label="حذف فیلتر">✕</a>
+    </div>
+
+    <div class="pagination" id="pagination-top" aria-label="صفحه‌بندی"></div>
+
+    <div class="product-grid" id="product-grid"></div>
+
+    <div class="promo-row">
+      <a class="promo-main" href="free-send.html">ارسالو رایگان کن !</a>
+      <a class="promo-side" href="free-send.html">مشاهده همه <span>‹</span></a>
+    </div>
+
+    <section class="free-send" id="free-send" aria-labelledby="free-send-title">
+      <h2 class="visually-hidden" id="free-send-title">محصولات ارسال رایگان</h2>
+      <div class="product-grid product-grid--tall" id="free-grid"></div>
+    </section>
+
+    <div class="pagination" id="pagination-bottom" aria-label="صفحه‌بندی"></div>
+
+    <p class="list-count" id="list-count"></p>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<nav id="site-bottomnav"></nav>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
