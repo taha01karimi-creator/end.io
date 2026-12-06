@@ -114,23 +114,6 @@ PORTFOLIO: list[dict] = [
         "photo": "",
     },
     {
-        "id": "titi-sneakers",
-        "title": "فروشگاه کفش و اسنیکر VELOCE",
-        "summary": "دموی تعاملی با ۳۰ محصول، فیلتر و سبد خرید",
-        "description": (
-            "فروشگاه کفش و اسنیکر با ۳۰ محصول، فیلتر دسته‌بندی و مرتب‌سازی،\n"
-            "نمای سریع محصول، علاقه‌مندی‌ها، سبد خرید و ورود نمایشی با شمارهٔ موبایل.\n"
-            "HTML5، CSS3 و JavaScript خالص؛ کاملاً واکنش‌گرا با تجربهٔ کاربری روان.\n"
-            "⚠️ نمونه‌کار نمایشی است؛ سفارش واقعی ثبت نمی‌شود."
-        ),
-        "tags": ["HTML5", "CSS3", "JavaScript", "UI/UX", "طراحی واکنش‌گرا"],
-        "links": {
-            "demo": "https://titi-demo-rvn26d.freebuff.site/",
-            "github": "https://github.com/taha01karimi-creator/TiTi",
-        },
-        "photo": "",
-    },
-    {
         "id": "kodline-shop",
         "title": "فروشگاه اینترنتی کدلاین — کفش و صندل",
         "summary": "فروشگاه چندصفحه‌ای با دسته‌بندی، جستجو، صفحهٔ محصول، سبد خرید و ورود نمایشی",
@@ -145,6 +128,23 @@ PORTFOLIO: list[dict] = [
         "links": {
             "demo": "https://kodline-shop-xfo4fg-preview.freebuff.site/",
             "github": "https://github.com/taha01karimi-creator/end.io",
+        },
+        "photo": "",
+    },
+    {
+        "id": "titi-sneakers",
+        "title": "فروشگاه کفش و اسنیکر VELOCE",
+        "summary": "دموی تعاملی با ۳۰ محصول، فیلتر و سبد خرید",
+        "description": (
+            "فروشگاه کفش و اسنیکر با ۳۰ محصول، فیلتر دسته‌بندی و مرتب‌سازی،\n"
+            "نمای سریع محصول، علاقه‌مندی‌ها، سبد خرید و ورود نمایشی با شمارهٔ موبایل.\n"
+            "HTML5، CSS3 و JavaScript خالص؛ کاملاً واکنش‌گرا با تجربهٔ کاربری روان.\n"
+            "⚠️ نمونه‌کار نمایشی است؛ سفارش واقعی ثبت نمی‌شود."
+        ),
+        "tags": ["HTML5", "CSS3", "JavaScript", "UI/UX", "طراحی واکنش‌گرا"],
+        "links": {
+            "demo": "https://titi-demo-rvn26d.freebuff.site/",
+            "github": "https://github.com/taha01karimi-creator/TiTi",
         },
         "photo": "",
     },
