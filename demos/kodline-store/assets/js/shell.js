@@ -270,10 +270,6 @@
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20.5a7.2 7.2 0 0 1 14.4 0"/></svg>' +
     "<span>ورود / عضویت</span>" +
     "</a>" +
-    '<a href="page.html?slug=webapp" class="bn-item" data-nav-page="webapp">' +
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 9.5 12 4l8 5.5V20H4Z"/><path d="M4 13h16"/></svg>' +
-    "<span>وب اپ</span>" +
-    "</a>" +
     "</nav>";
 
   function renderShell() {
